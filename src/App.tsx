@@ -410,7 +410,7 @@ function App() {
                 <BookOpen className="w-6 h-6 text-white" />
               </div>
               <span className="text-2xl font-bold bg-gradient-to-r from-[#778DA9] to-[#E0E1DD] bg-clip-text text-transparent">
-                Gyaan Sagar
+                GyaanSagar
               </span>
             </div>
 
