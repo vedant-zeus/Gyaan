@@ -439,11 +439,12 @@ function App() {
 
               {/* Sign In Button */}
               <button 
-                onClick={handleSignInClick}
+                
                 className="relative px-8 py-3 bg-gradient-to-r from-[#415A77] to-[#778DA9] rounded-full font-semibold text-white transform hover:scale-105 transition-all duration-300 hover:shadow-2xl hover:shadow-[#778DA9]/25 overflow-hidden group"
               >
                 <span className="relative z-10">{t.nav.signIn}</span>
                 <div className="absolute inset-0 bg-gradient-to-r from-[#778DA9] to-[#415A77] opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                <a href='http://localhost:5174/signin' className="absolute inset-0 z-20" onClick={handleSignInClick}></a>
                 <div className="absolute inset-0 animate-pulse bg-gradient-to-r from-transparent via-white/20 to-transparent transform -skew-x-12 group-hover:translate-x-full transition-transform duration-700"></div>
               </button>
             </div>
@@ -515,10 +516,10 @@ function App() {
     onClick={handleSignInClick} // 👈 Added Sign In handler
     className="group relative px-10 py-4 bg-gradient-to-r from-[#415A77] to-[#778DA9] rounded-full font-bold text-lg text-white transform hover:scale-110 transition-all duration-300 hover:shadow-2xl hover:shadow-[#778DA9]/25 overflow-hidden"
   >
-    <span className="relative z-10 flex items-center">
+    <a href='http://localhost:5174/signin' className="relative z-10 flex items-center">
       {t.hero.startLearning}{" "}
       <Play className="ml-2 w-5 h-5 group-hover:animate-bounce" />
-    </span>
+    </a>
     <div className="absolute inset-0 bg-gradient-to-r from-[#778DA9] to-[#415A77] opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
   </button>
 </div>
